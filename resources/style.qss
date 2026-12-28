@@ -1,0 +1,156 @@
+* {
+    font-family: "Segoe UI", "Segoe UI Variable Text", "Inter", "Noto Sans", "DejaVu Sans", sans-serif;
+    font-size: 12px;
+    color: @text;
+    outline: none;
+}
+QLabel { background: transparent; }
+
+QFrame#SingleBar {
+    background: @bar_bg;
+    border: 1px solid @border;
+}
+
+QFrame#VDivider { background: @separator; border: none; }
+
+QToolButton#Tile {
+    background: transparent;
+    border: none;
+    border-radius: @r_row;
+}
+QToolButton#Tile[kind="dock"] { border-radius: @r_tile; }
+QToolButton#Tile:hover,
+QToolButton#Tile[hot="true"]  { background: @hover; }
+QToolButton#Tile:pressed      { background: @pressed; }
+
+
+QLabel#ClockTime { font-size: @fs_time; font-weight: bold; padding: 0; }
+QLabel#ClockDate { font-size: @fs_date; color: @muted;      padding: 0; }
+
+QLabel#Tip {
+    background: @popup_bg;
+    border: 1px solid @border;
+    border-radius: @r_tip;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+QFrame#Flyout {
+    background: @popup_bg;
+    border: 1px solid @border;
+    border-radius: @r_popup;
+}
+QLabel#Head      { font-size: 13px; font-weight: bold; }
+QLabel#Muted     { font-size: 11px; color: @muted; }
+QLabel#MutedMenu { font-size: 12px; color: @muted; }
+
+QFrame#Divider { background: @separator; border: none; }
+
+QFrame#Row { background: transparent; border: none; border-radius: @r_row; }
+QFrame#Row:hover,
+QFrame#Row[hot="true"]       { background: @hover; }
+QFrame#Row:disabled:hover    { background: transparent; }
+QLabel#RowName               { font-size: 12px; }
+QLabel#RowName:disabled      { color: @muted; }
+QLabel#RowSub                { font-size: 11px; color: @muted; }
+QLabel#RowRight              { font-size: 11px; color: @muted; }
+QLabel#RowRight[kind="accent"] { color: @accent; font-weight: bold; }
+
+QPushButton#Small {
+    background: @btn;
+    color: @text;
+    border: none;
+    border-radius: @r_btn;
+    font-size: 11px;
+}
+QPushButton#Small:hover { background: @btn_hover; }
+QPushButton#Small[accent="true"]        { background: @accent; color: @accent_text; font-weight: bold; }
+QPushButton#Small[accent="true"]:hover  { background: @accent_hover; }
+
+QLineEdit#Field, QLineEdit#ScreenSearch {
+    background: @field;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: @r_btn;
+    padding: 0 10px;
+    selection-background-color: @accent;
+    selection-color: @accent_text;
+}
+QLineEdit#Field:focus, QLineEdit#ScreenSearch:focus { border: 1px solid @accent; }
+QLineEdit#ScreenSearch { font-size: 14px; padding: 0 12px; }
+
+QFrame#PwBox { background: @hover; border: none; border-radius: @r_row; }
+
+QSlider::groove:horizontal   { height: 4px; background: @btn; border-radius: 2px; }
+QSlider::sub-page:horizontal { background: @accent; border-radius: 2px; }
+QSlider::add-page:horizontal { background: transparent; }
+QSlider::handle:horizontal {
+    background: @accent;
+    width: 14px; height: 14px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+QSlider::handle:horizontal:hover { background: @accent_hover; }
+
+QScrollArea, QScrollArea > QWidget > QWidget { background: transparent; border: none; }
+QScrollBar:vertical { background: transparent; width: 6px; margin: 0; }
+QScrollBar::handle:vertical { background: @btn_hover; border-radius: 3px; min-height: 24px; }
+QScrollBar::handle:vertical:hover { background: rgba(255, 255, 255, 70); }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }
+
+QFrame#NotifCard { background: @hover; border: none; border-radius: @r_row; }
+QToolButton#CardClose {
+    background: transparent; border: none; border-radius: @r_btn;
+}
+QToolButton#CardClose:hover { background: @btn_hover; }
+QLabel#CardTitle { font-size: 12px; font-weight: bold; }
+QLabel#CardBody  { font-size: 11px; color: @muted; }
+
+QWidget#AppsScreen { background: @screen_bg; }
+QLabel#ScreenTitle { font-size: 20px; font-weight: bold; }
+
+QPushButton#Tab {
+    background: @btn; color: @text; border: none; border-radius: @r_btn; font-size: 12px;
+}
+QPushButton#Tab:hover { background: @btn_hover; }
+QPushButton#Tab[active="true"]       { background: @accent; color: @accent_text; font-weight: bold; }
+QPushButton#Tab[active="true"]:hover { background: @accent_hover; }
+
+QToolButton#PageArrow { background: @btn; border: none; border-radius: 22px; }
+QToolButton#PageArrow:hover { background: @btn_hover; }
+
+QFrame#GridTile { background: transparent; border: none; border-radius: 16px; }
+QFrame#GridTile:hover,
+QFrame#GridTile[hot="true"] { background: @hover; }
+QLabel#GridName { font-size: 13px; }
+
+QFrame#Dot { background: @muted; border: none; border-radius: 4px; }
+QFrame#Dot[active="true"] { background: @accent; border-radius: 5px; }
+
+QWidget#SettingsWin { background: @popup_bg; }
+QFrame#Sidebar { background: @bar_bg; border: none; border-right: 1px solid @border; }
+QPushButton#NavBtn { text-align: left; padding: 0 14px; background: transparent; border: none; border-radius: @r_row; }
+QPushButton#NavBtn:hover { background: @hover; }
+QPushButton#NavBtn[active="true"] { background: @btn; font-weight: bold; }
+QLabel#PageTitle { font-size: 20px; font-weight: bold; }
+QLabel#Section { font-size: 12px; font-weight: bold; color: @muted; }
+QFrame#SettingRow { background: @field; border: 1px solid @separator; border-radius: @r_row; }
+QPushButton#Seg { background: @btn; border: none; border-radius: @r_btn; padding: 0 14px; font-size: 12px; }
+QPushButton#Seg:hover { background: @btn_hover; }
+QPushButton#Seg[active="true"] { background: @accent; color: @accent_text; font-weight: bold; }
+QPushButton#Seg:disabled { background: @field; color: @muted; }
+QPushButton#Small:disabled { background: @field; color: @muted; }
+QComboBox#Opt { background: @btn; border: none; border-radius: @r_btn; padding: 0 10px; min-height: 30px; }
+QComboBox#Opt:hover { background: @btn_hover; }
+QComboBox#Opt::drop-down { width: 22px; border: none; }
+QComboBox QAbstractItemView { background: @popup_bg; border: 1px solid @border; selection-background-color: @btn; selection-color: @text; outline: none; }
+QListWidget#AppPick { background: @field; border: 1px solid @separator; border-radius: @r_row; padding: 4px; }
+QListWidget#AppPick::item { padding: 6px; border-radius: @r_btn; }
+QListWidget#AppPick::item:hover { background: @hover; }
+QListWidget#AppPick::item:selected { background: @btn; color: @text; }
+QDialog#SettingsWin { background: @popup_bg; }
+QFrame#SettingRow QLabel:disabled { color: @muted; }
+QPushButton#Seg[active="true"]:disabled { background: @btn; color: @muted; }
+QSlider::sub-page:horizontal:disabled { background: @btn_hover; }
+QSlider::handle:horizontal:disabled { background: @muted; }
